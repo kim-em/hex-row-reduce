@@ -9,7 +9,7 @@ leanOptions = [
 [[require]]
 name = "HexMatrix"
 git = "https://github.com/leanprover/hex-matrix.git"
-rev = "v0.10.0"
+rev = "v0.11.0"
 
 [[lean_lib]]
 name = "HexRowReduce"
